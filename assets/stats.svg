@@ -1,0 +1,48 @@
+<svg width="1200" height="250" viewBox="0 0 1200 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1200" y2="250" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0D1424"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="56" y="148" width="500" height="12" rx="6"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="250" rx="16" fill="url(#cardBg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="249" rx="15.5" stroke="#1E293B"/>
+
+  <!-- Left Panel: Metrics + Languages -->
+  <text x="56" y="42" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.2">GITHUB OVERVIEW · ANIMESHADK10-OPS</text>
+
+  <!-- Stat Pills -->
+  <rect x="56" y="60" width="154" height="58" rx="10" fill="#0F172A" stroke="#1E293B"/>
+  <text x="72" y="86" fill="#22D3EE" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">18</text>
+  <text x="72" y="106" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Original Public Repos</text>
+
+  <rect x="224" y="60" width="154" height="58" rx="10" fill="#0F172A" stroke="#1E293B"/>
+  <text x="240" y="86" fill="#818CF8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">0</text>
+  <text x="240" y="106" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Total Stars</text>
+
+  <rect x="392" y="60" width="164" height="58" rx="10" fill="#0F172A" stroke="#1E293B"/>
+  <text x="408" y="86" fill="#34D399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="800">3</text>
+  <text x="408" y="106" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Total Forks</text>
+
+  <!-- Language Bar -->
+  <text x="56" y="138" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="600">Primary Languages Across Public Builds</text>
+  <rect x="56" y="148" width="500" height="12" rx="6" fill="#1E293B"/>
+  <g clip-path="url(#barClip)">
+    <rect x="56.0" y="148" width="222.2" height="12" fill="#F1E05A"/><rect x="278.2" y="148" width="83.3" height="12" fill="#3572A5"/><rect x="361.6" y="148" width="83.3" height="12" fill="#3178C6"/><rect x="444.9" y="148" width="55.6" height="12" fill="#A855F7"/><rect x="500.4" y="148" width="55.6" height="12" fill="#E34C26"/>
+  </g>
+  <circle cx="61" cy="182" r="4.5" fill="#F1E05A"/><text x="72" y="186" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">JavaScript <tspan fill="#64748B">44%</tspan></text><circle cx="233" cy="182" r="4.5" fill="#3572A5"/><text x="244" y="186" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Python <tspan fill="#64748B">17%</tspan></text><circle cx="405" cy="182" r="4.5" fill="#3178C6"/><text x="416" y="186" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">TypeScript <tspan fill="#64748B">17%</tspan></text><circle cx="61" cy="206" r="4.5" fill="#A855F7"/><text x="72" y="210" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">CSS <tspan fill="#64748B">11%</tspan></text><circle cx="233" cy="206" r="4.5" fill="#E34C26"/><text x="244" y="210" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">HTML <tspan fill="#64748B">11%</tspan></text>
+
+  <!-- Divider -->
+  <line x1="600" y1="32" x2="600" y2="218" stroke="#1E293B"/>
+
+  <!-- Right Panel: Recently Active -->
+  <text x="640" y="42" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" letter-spacing="1.2">RECENTLY ACTIVE REPOSITORIES</text>
+  <text x="640" y="72" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5">Latest shipped code &amp; active engineering</text>
+  <rect x="640" y="94" width="504" height="32" rx="8" fill="#0F172A" stroke="#1E293B"/><circle cx="658" cy="110" r="4" fill="#3572A5"/><text x="672" y="114" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">TokenRouter</text><text x="1128" y="114" text-anchor="end" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Python</text><rect x="640" y="136" width="504" height="32" rx="8" fill="#0F172A" stroke="#1E293B"/><circle cx="658" cy="152" r="4" fill="#F1E05A"/><text x="672" y="156" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">Analog</text><text x="1128" y="156" text-anchor="end" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">JavaScript</text><rect x="640" y="178" width="504" height="32" rx="8" fill="#0F172A" stroke="#1E293B"/><circle cx="658" cy="194" r="4" fill="#3178C6"/><text x="672" y="198" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600">DataNova-Dextrosage</text><text x="1128" y="198" text-anchor="end" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">TypeScript</text>
+
+  <text x="1144" y="232" text-anchor="end" fill="#475569" font-family="ui-monospace, monospace" font-size="11">auto-synced 2026-12-21</text>
+</svg>
